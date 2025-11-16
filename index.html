@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEPE² - The Most Bullish Frog</title>
+    <meta name="description" content="PEPE² is the next evolution of the iconic meme frog — a blend of humor, intelligence, and crypto energy.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;900&family=Chakra+Petch:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        :root {
+            --primary-green: #00ff7f; /* Spring Green */
+            --glow-green: #6cffb3;   /* Lighter glow */
+            --dark-bg: #050505;       /* True Black */
+            --card-bg: #111111;       /* Dark Gray */
+            --text-color: #f5f5f5;
+            --border-color: #222222;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Chakra Petch', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        /* Scroll Animations */
+        .hidden {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-top: 60px;
+            padding-bottom: 60px;
+        }
+
+        .hero-logo {
+            width: 200px;
+            height: 200px;
+            margin-bottom: 2.5rem;
+            animation: logo-float 5s ease-in-out infinite;
+            filter: drop-shadow(0 0 25px var(--primary-green));
+        }
+
+        @keyframes logo-float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            font-size: clamp(3rem, 12vw, 7rem);
+            line-height: 1;
+            color: var(--text-color);
+            margin-bottom: 1rem;
+        }
+
+        .hero .slogan {
+            font-size: clamp(1.2rem, 5vw, 2rem);
+            color: var(--primary-green);
+            margin-bottom: 2.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--dark-bg);
+            padding: 18px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 700;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .buy-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px var(--primary-green);
+        }
+
+        .contract-address {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 10px 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            max-width: 90%;
+            margin: 2rem auto;
+        }
+
+        .contract-address span {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-right: 1rem;
+        }
+        
+        .copy-button {
+            background: var(--primary-green);
+            color: var(--dark-bg);
+            border: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: background-color 0.2s;
+        }
+
+        .copy-button:hover {
+            background-color: var(--glow-green);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--border-color);
+            border-radius: 50%;
+            text-decoration: none;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .social-link:hover {
+            border-color: var(--primary-green);
+            transform: scale(1.1);
+        }
+
+        .social-link svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--text-color);
+        }
+
+
+        /* General Section Styling */
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin-bottom: 1.5rem;
+            color: var(--primary-green);
+        }
+        
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            font-size: 1.25rem;
+            line-height: 1.7;
+            color: #d1d5db; /* Lighter gray for text */
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+        }
+        
+        /* Chart Section */
+        .chart-container {
+            width: 100%;
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            overflow: hidden;
+        }
+
+        .chart-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Meme Gallery */
+        .meme-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .meme-card {
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .meme-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .meme-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .meme-card figcaption {
+            background-color: var(--card-bg);
+            padding: 1rem;
+            font-style: italic;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3.5rem; }
+            .hero .slogan { font-size: 1.5rem; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <!-- NEW GREEN LOGO -->
+            <img src="https://i.ibb.co/cSHpsKDH/pepe2-green-logo.png" alt="PEPE² Logo" class="hero-logo">
+            
+            <h1>PEPE SQUARED</h1>
+            <p class="slogan">THE MOST BULLISH FROG</p>
+
+            <!-- 
+                UPDATE THIS LINK! 
+                Replace the '#' with your Pump.fun or Raydium link when you launch.
+            -->
+            <a href="#" class="buy-button">BUY $PEPE²</a>
+            
+            <div class="contract-address">
+                <!-- 
+                    UPDATE THIS ADDRESS! 
+                    Replace 'SOON...' with your actual contract address.
+                -->
+                <span id="contract-id">SOON...</span>
+                <button class="copy-button" id="copy-btn">COPY</button>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://x.com/OfficialPepe2x" target="_blank" class="social-link" aria-label="X/Twitter">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="#" target="_blank" class="social-link" aria-label="Telegram">
+                    <!-- Add your Telegram link to the href="#" -->
+                    <svg viewBox="0 0 24 24"><path d="M15.39,12.05,10.27,15.2a.52.52,0,0,1-.77-.42V14.11l4.28-2.09-4.28-2.1V8.22a.52.52,0,0,1,.77-.42l5.12,3.15A.51.51,0,0,1,15.39,12.05Z"/><path d="M12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20Z"/></svg>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="hidden">
+        <div class="container">
+            <h2>NEXT EVOLUTION</h2>
+            <p class="section-description">
+                Pepe² is the next evolution of the iconic meme frog — a blend of humor, intelligence, and crypto energy. He’s not just a meme anymore; he’s a symbol of community power, sharp wit, and unstoppable vibes.
+            </p>
+        </div>
+    </section>
+
+    <!-- Live Chart Section -->
+    <section id="chart" class="hidden">
+        <div class="container">
+            <h2>LIVE CHART</h2>
+            <div class="card chart-container">
+                <!-- 
+                    UPDATE THIS CHART!
+                    1. Remove the text below ("Chart goes live...").
+                    2. Uncomment the iframe tag.
+                    3. Replace the 'src' with your chart link from DexScreener, etc.
+                -->
+                <p>Chart Available After Launch</p>
+                <!--
+                <iframe 
+                    src="YOUR_DEXSCREENER_EMBED_LINK_HERE">
+                </iframe>
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Meme Gallery Section -->
+    <section id="memes" class="hidden">
+        <div class="container">
+            <h2>MEME VAULT</h2>
+            <div class="meme-gallery">
+                <figure class="meme-card">
+                    <img src="https://i.ibb.co/bF9TjYm/pepe2-banner.png" alt="Pepe Gaming Meme">
+                    <figcaption>The squad preparing for a 100x.</figcaption>
+                </figure>
+                <figure class="meme-card">
+                    <img src="https://i.imgflip.com/4962s5.jpg" alt="Pepe Silvia Meme">
+                    <figcaption>Explaining the Pepe² meta to a nocoiner.</figcaption>
+                </figure>
+                <figure class="meme-card">
+                    <img src="https://media.tenor.com/7gmakX0b-Y4AAAAC/pepe-the-frog-money.gif" alt="Pepe Money GIF">
+                    <figcaption>How it feels to hold $PEPE².</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>$PEPE² 2024</p>
+            <p style="color: var(--primary-green); margin-top: 0.5rem;">A masterpiece by Devpumpkin.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Copy to Clipboard
+        const copyButton = document.getElementById('copy-btn');
+        const contractId = document.getElementById('contract-id');
+
+        copyButton.addEventListener('click', () => {
+            const textToCopy = contractId.textContent.trim();
+            if (textToCopy === "SOON...") return;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                copyButton.textContent = 'COPIED!';
+                setTimeout(() => {
+                    copyButton.textContent = 'COPY';
+                }, 2000);
+            });
+        });
+
+        // Fade-in on Scroll Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+
+</body>
+</html>
